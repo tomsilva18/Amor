@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="theme-color" content="#c2185b">
+    <title>💖 É sempre você - amor da minha vidah 💖</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@400;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TELA DE BOAS-VINDAS -->
+    <div class="welcome-overlay" id="welcomeOverlay">
+        <div class="welcome-box">
+            <div class="welcome-hearts">🌹💕🌹</div>
+            <h2 class="welcome-title">Nosso Dia<br><em>Amo você</em></h2>
+            <p class="welcome-sub">Voce e a Razão de Tornar Meus dias Melhores…</p>
+            
+            <button class="welcome-btn" id="enterBtn">
+                <span>🎵 Entrar 🎵</span>
+            </button>
+            
+            <p class="welcome-hint">✨ Clique no botão acima ✨</p>
+            <p class="welcome-hint" style="font-size: 0.7rem; margin-top: 8px;">🎵 Photograph - Ed Sheeran 🎵</p>
+        </div>
+    </div>
+
+    <div class="particles" id="particles"></div>
+    <div class="stars" id="stars"></div>
+
+    <!-- Botão da música -->
+    <button class="music-control" id="musicBtn" style="display: none;" onclick="toggleMusic()">
+        <span class="music-icon">🎵</span>
+        <span class="music-label">Tocar música</span>
+    </button>
+
+    <div class="container" style="display: none;" id="mainContent">
+        
+        <!-- HEADER (menor, mais delicado) -->
+        <header class="header">
+            <div class="header-glow"></div>
+            <div class="rose-left">🌹</div>
+            <div class="rose-right">🌹</div>
+            <p class="header-eyebrow">✨ Nosso Dia ✨</p>
+            <h1 class="header-title">Feliz Nosso Dia <br><em>Meu Amor</em></h1><br><em  > Te Amooooooo💖</em>
+            <div class="date" id="currentDate"></div>
+        </header>
+
+        <!-- MENSAGEM ROMÂNTICA (curta e doce) -->
+        <section class="love-message">
+            <div class="love-message-inner">
+                <p>💕 Você é meu Tudo 💕</p>
+                <p>🎵 "We kept this love in a photograph" 🎵</p>
+            </div>
+        </section>
+
+        <!-- SLIDESHOW - GRANDE NO CENTRO -->
+        <section class="slideshow-section">
+            <h2 class="slideshow-title">📸 Nossos Momentos 📸</h2>
+            <div id="slideshowWrapper">
+                <div id="slideTrack"></div>
+                <button class="slide-btn prev" onclick="prevSlide()">&#8249;</button>
+                <button class="slide-btn next" onclick="nextSlide()">&#8250;</button>
+                <div class="slide-dots" id="slideDots"></div>
+            </div>
+        </section>
+
+        <!-- CONTADOR - EMBAIXO (destaque) -->
+        <section class="counter-section">
+            <p class="counter-title">⏰ Desde que Tudo Começou⏰</p>
+            <div class="counter-box">
+                <div class="counter-item">
+                    <div class="counter-number" id="days">000</div>
+                    <div class="counter-label">Dias</div>
+                </div>
+                <div class="counter-sep">:</div>
+                <div class="counter-item">
+                    <div class="counter-number" id="hours">00</div>
+                    <div class="counter-label">Horas</div>
+                </div>
+                <div class="counter-sep">:</div>
+                <div class="counter-item">
+                    <div class="counter-number" id="minutes">00</div>
+                    <div class="counter-label">Minutos</div>
+                </div>
+                <div class="counter-sep">:</div>
+                <div class="counter-item">
+                    <div class="counter-number" id="seconds">00</div>
+                    <div class="counter-label">Segundos</div>
+                </div>
+            </div>
+            <p class="counter-subtitle">💝 Cada segundo ao seu lado é especial 💝</p>
+        </section>
+        
+        <!-- RODAPÉ -->
+        <footer style="text-align: center; margin-top: 20px; padding: 20px; opacity: 0.5; font-size: 0.7rem;">
+            <p>💝 Feito com todo amor do mundo para você 💝</p>
+        </footer>
+    </div>
+
+    <audio id="bgMusic" loop preload="auto">
+        <source src="musica/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
